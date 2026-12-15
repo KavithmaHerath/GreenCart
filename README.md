@@ -1,7 +1,7 @@
 # 🌍 GreenCart – Carbon-Aware E-Commerce Platform
 
 <p align="center">
-  <img src="./greencart.png" alt="GreenCart Application Preview" width="100%">
+  <img src="./greencart.png" alt="GreenCart Application Preview" width="800%">
 </p>
  
 <p align="center">
