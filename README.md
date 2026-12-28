@@ -216,7 +216,7 @@ The resulting sustainability information is displayed throughout the shopping ex
 
 **Kavithma Herath**
 
-**GreenCart – Carbon-Aware E-Commerce Platform**
+***GreenCart – Carbon-Aware E-Commerce Platform***
 ---
 
 <p align="center">   <strong> Good For You. Lighter On Earth. 🌍 </strong> </p>
